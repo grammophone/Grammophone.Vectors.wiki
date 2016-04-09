@@ -8,6 +8,6 @@ The above are summarized in the following UML diagram.
 
 ![Vectors class diagram](http://s17.postimg.org/imk0wke4f/Vectors.png)
 
-For example usage, please take a look at the [first example](https://github.com/grammophone/Gramma.Optimization/wiki/1.-A-simple-example) and the [second example](https://github.com/grammophone/Gramma.Optimization/wiki/2.-Another-example) of the [Gramma.Optimization](https://github.com/grammophone/Gramma.Optimization) library which relies on this one.
+For example usage, please take a look at the [first example](https://github.com/grammophone/Grammophone.Optimization/wiki/1.-A-simple-example) and the [second example](https://github.com/grammophone/Grammophone.Optimization/wiki/2.-Another-example) of the [Grammophone.Optimization](https://github.com/grammophone/Grammophone.Optimization) library which relies on this one.
 
 This library has no dependencies.
